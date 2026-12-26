@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-labelledby="gamesTileTitle gamesTileDesc">
+  <title id="gamesTileTitle">Games sketch tile</title>
+  <desc id="gamesTileDesc">Ink sketch of a game controller, toy blocks, a die and a small flag on aged paper.</desc>
+  <defs>
+    <pattern id="gamesTileGrain" width="48" height="48" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="10" r="1" fill="#b9a88c" opacity=".35"/>
+      <circle cx="31" cy="26" r=".8" fill="#b9a88c" opacity=".3"/>
+      <circle cx="18" cy="41" r=".7" fill="#b9a88c" opacity=".28"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="240" rx="14" fill="#f4ead6"/>
+  <rect width="1000" height="240" rx="14" fill="url(#gamesTileGrain)"/>
+  <rect x="14" y="14" width="972" height="212" rx="12" fill="none" stroke="#3d3730" stroke-width="2"/>
+  <rect x="24" y="24" width="952" height="192" rx="8" fill="none" stroke="#9a8870" stroke-width="1.1" stroke-dasharray="1 6" stroke-linecap="round"/>
+
+  <!-- controller cord -->
+  <path d="M300 64 C 282 20 414 8 460 46 C 494 74 468 114 520 122 C 548 126 564 118 578 102" fill="none" stroke="#3d3730" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- shadows -->
+  <ellipse cx="300" cy="198" rx="112" ry="11" fill="#d9c7a7" opacity=".55"/>
+  <ellipse cx="710" cy="194" rx="94" ry="10" fill="#d9c7a7" opacity=".55"/>
+
+  <!-- game controller -->
+  <g transform="translate(300 132) rotate(-3) scale(1.22) translate(-930 -212)">
+    <path d="M860 184 C 872 160 902 158 930 170 C 958 158 988 160 1000 184 C 1014 214 1006 252 984 260 C 964 266 952 246 944 230 C 936 226 924 226 916 230 C 908 246 896 266 876 260 C 854 252 846 214 860 184 Z" fill="#dcc8a5" stroke="#3d3730" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M880 252 L890 259 M892 250 L902 259 M904 246 L914 254" fill="none" stroke="#b59c7b" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M891 190 h10 v9 h9 v10 h-9 v9 h-10 v-9 h-9 v-10 h9 z" fill="#4b453e" stroke="#3d3730" stroke-width="1.2" stroke-linejoin="round"/>
+    <circle cx="964" cy="194" r="6.5" fill="#7f825c" stroke="#3d3730" stroke-width="1.2"/>
+    <circle cx="982" cy="212" r="6.5" fill="#8b6f52" stroke="#3d3730" stroke-width="1.2"/>
+    <circle cx="964" cy="230" r="6.5" fill="#a0a789" stroke="#3d3730" stroke-width="1.2"/>
+    <circle cx="946" cy="212" r="6.5" fill="#6f665b" stroke="#3d3730" stroke-width="1.2"/>
+    <rect x="916" y="207" width="8" height="4" rx="2" fill="#8f7b61"/>
+    <rect x="928" y="207" width="8" height="4" rx="2" fill="#8f7b61"/>
+  </g>
+
+  <!-- toy blocks -->
+  <g stroke="#3d3730" stroke-width="2.2" stroke-linejoin="round">
+    <polygon points="646,120 666,108 730,108 710,120" fill="#e9d9ba"/>
+    <rect x="646" y="120" width="64" height="66" fill="#d3bd99"/>
+    <polygon points="710,120 730,108 730,174 710,186" fill="#ab9170"/>
+    <polygon points="724,144 740,134 784,134 768,144" fill="#b6bb9e"/>
+    <rect x="724" y="144" width="44" height="42" fill="#8f9673"/>
+    <polygon points="768,144 784,134 784,176 768,186" fill="#707758"/>
+  </g>
+
+  <!-- die -->
+  <g transform="rotate(10 862 122)" stroke="#3d3730" stroke-width="2.2">
+    <rect x="832" y="90" width="58" height="58" rx="8" fill="#f1e4c8"/>
+    <g fill="#4b453e" stroke="none">
+      <circle cx="848" cy="106" r="4"/>
+      <circle cx="874" cy="106" r="4"/>
+      <circle cx="861" cy="119" r="4"/>
+      <circle cx="848" cy="132" r="4"/>
+      <circle cx="874" cy="132" r="4"/>
+    </g>
+  </g>
+
+  <!-- flag -->
+  <path d="M940 88 L940 190" fill="none" stroke="#3d3730" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M940 92 L978 104 L940 118 Z" fill="#8f9673" stroke="#3d3730" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M940 92 L954 96 L940 118 Z" fill="#a9ae91" opacity=".85"/>
+
+  <!-- sparkles -->
+  <g fill="#b89b6a" opacity=".8">
+    <path d="M520 54 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 z"/>
+    <path d="M904 56 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 z" opacity=".7"/>
+    <circle cx="606" cy="196" r="2.2"/>
+    <circle cx="566" cy="180" r="1.8"/>
+    <circle cx="918" cy="190" r="2"/>
+  </g>
+</svg>
