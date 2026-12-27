@@ -1,10 +1,9 @@
-<p align="center"><sub>&nbsp;·&nbsp; A PERSONAL ILLUSTRATED ARCHIVE &nbsp;·&nbsp;</sub></p>
+<div align="center"><sub>&nbsp;·&nbsp; A PERSONAL ILLUSTRATED ARCHIVE &nbsp;·&nbsp;</sub></div>
 
 <h1 align="center">The Little Internet Archive</h1>
 
-<p align="center"><em>A small collection of places worth keeping.</em></p>
-
 <p align="center">
+  <em>A small collection of places worth keeping.</em><br>
   <img src="assets/sketchbook-header.svg" alt="Hand-drawn sketchbook illustration of a vintage film projector with reels, an open notebook, a pencil and a game controller on aged paper" width="100%">
 </p>
 
@@ -13,24 +12,24 @@
     <td width="50%" align="center" valign="top">
       <a href="#the-cinema-shelf">
         <img src="assets/cinema-tile.svg" alt="Ink sketch of a vintage film projector, film reel, curling film strip and film still on aged paper" width="100%">
-        <br>
-        <sub>PLATE 01 &nbsp;·&nbsp; CINEMA</sub>
-        <br>
-        <strong>THE CINEMA SHELF</strong>
-        <br>
-        <em>Films to discover and places to watch.</em>
       </a>
+      <br>
+      <sub>PLATE 01 &nbsp;·&nbsp; CINEMA</sub>
+      <br>
+      <a href="#the-cinema-shelf"><strong>THE CINEMA SHELF</strong></a>
+      <br>
+      <em>Films to discover and places to watch.</em>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="#the-game-world">
         <img src="assets/games-tile.svg" alt="Ink sketch of a game controller, toy blocks, a die and a small flag on aged paper" width="100%">
-        <br>
-        <sub>PLATE 02 &nbsp;·&nbsp; GAMES</sub>
-        <br>
-        <strong>THE GAME WORLD</strong>
-        <br>
-        <em>Games to play and worlds to explore.</em>
       </a>
+      <br>
+      <sub>PLATE 02 &nbsp;·&nbsp; GAMES</sub>
+      <br>
+      <a href="#the-game-world"><strong>THE GAME WORLD</strong></a>
+      <br>
+      <em>Games to play and worlds to explore.</em>
     </td>
   </tr>
 </table>
@@ -62,6 +61,8 @@
   `MOVIES` · `STREAMING`
 -->
 
+<p align="center"><sub><a href="#the-little-internet-archive">Back to archive ↑</a></sub></p>
+
 ---
 
 <p><sub>SECTION 02 &nbsp;·&nbsp; GAMES</sub></p>
@@ -88,6 +89,8 @@
 
   `GAMES` · `PLAY IN BROWSER`
 -->
+
+<p align="center"><sub><a href="#the-little-internet-archive">Back to archive ↑</a></sub></p>
 
 ---
 
