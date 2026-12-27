@@ -1,92 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-labelledby="cinemaTileTitle cinemaTileDesc">
-  <title id="cinemaTileTitle">Cinema sketch tile</title>
-  <desc id="cinemaTileDesc">Ink sketch of a vintage film projector, film reel and a film still on aged paper.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" role="img" aria-labelledby="cinemaTileTitle cinemaTileDesc">
+  <title id="cinemaTileTitle">Cinema sketch plate</title>
+  <desc id="cinemaTileDesc">Ink and pencil sketch of a vintage film projector, a film reel, a curling film strip and a film still on aged paper.</desc>
   <defs>
     <pattern id="cinemaTileGrain" width="48" height="48" patternUnits="userSpaceOnUse">
       <circle cx="7" cy="10" r="1" fill="#b9a88c" opacity=".35"/>
       <circle cx="31" cy="26" r=".8" fill="#b9a88c" opacity=".3"/>
       <circle cx="18" cy="41" r=".7" fill="#b9a88c" opacity=".28"/>
+      <circle cx="42" cy="6" r=".6" fill="#b9a88c" opacity=".25"/>
     </pattern>
-    <clipPath id="stillClip">
-      <rect x="682" y="110" width="152" height="80"/>
+    <clipPath id="cinemaTileStillClip">
+      <rect x="528" y="204" width="132" height="82"/>
     </clipPath>
   </defs>
-  <rect width="1000" height="240" rx="14" fill="#f4ead6"/>
-  <rect width="1000" height="240" rx="14" fill="url(#cinemaTileGrain)"/>
-  <rect x="14" y="14" width="972" height="212" rx="12" fill="none" stroke="#3d3730" stroke-width="2"/>
-  <rect x="24" y="24" width="952" height="192" rx="8" fill="none" stroke="#9a8870" stroke-width="1.1" stroke-dasharray="1 6" stroke-linecap="round"/>
+
+  <!-- aged paper -->
+  <rect width="720" height="480" rx="18" fill="#f4ead6"/>
+  <rect width="720" height="480" rx="18" fill="url(#cinemaTileGrain)"/>
+  <rect x="16" y="16" width="688" height="448" rx="14" fill="none" stroke="#3d3730" stroke-width="2.2"/>
+  <rect x="27" y="27" width="666" height="426" rx="9" fill="none" stroke="#9a8870" stroke-width="1.2" stroke-dasharray="1 6" stroke-linecap="round"/>
+  <circle cx="366" cy="238" r="168" fill="#eadbc0" opacity=".62"/>
 
   <!-- light beam -->
-  <polygon points="496,128 700,106 700,200 496,178" fill="#fbf3e2" opacity=".65"/>
-  <path d="M496 128 L700 106 M496 178 L700 200" fill="none" stroke="#b09d80" stroke-width="1.1" stroke-dasharray="2 7" stroke-linecap="round" opacity=".65"/>
-
-  <!-- film reel -->
-  <circle cx="150" cy="126" r="62" fill="#e8d7b9" stroke="#3d3730" stroke-width="2.4"/>
-  <circle cx="150" cy="126" r="44" fill="none" stroke="#8f7b61" stroke-width="1.4" stroke-dasharray="3 5"/>
-  <path d="M161 137 L178 154 M139 137 L122 154 M139 115 L122 98 M161 115 L178 98" fill="none" stroke="#8f7b61" stroke-width="1.5" stroke-linecap="round"/>
-  <circle cx="150" cy="126" r="10" fill="#c7ad86" stroke="#3d3730" stroke-width="2"/>
-
-  <!-- film strip -->
-  <path d="M188 176 C 214 206 256 206 286 180" fill="none" stroke="#3d3730" stroke-width="18" stroke-linecap="round"/>
-  <path d="M188 176 C 214 206 256 206 286 180" fill="none" stroke="#d6c09c" stroke-width="14" stroke-linecap="round"/>
-  <path d="M188 176 C 214 206 256 206 286 180" fill="none" stroke="#f4ead6" stroke-width="4" stroke-dasharray="3 7"/>
-
-  <!-- projector -->
-  <ellipse cx="390" cy="196" rx="150" ry="10" fill="#d9c7a7" opacity=".55"/>
-
-  <circle cx="344" cy="86" r="28" fill="#e8d7b9" stroke="#3d3730" stroke-width="2.2"/>
-  <circle cx="344" cy="86" r="18" fill="none" stroke="#8f7b61" stroke-width="1.3" stroke-dasharray="3 5"/>
-  <circle cx="344" cy="86" r="5" fill="#c7ad86" stroke="#3d3730" stroke-width="1.6"/>
-  <circle cx="404" cy="98" r="22" fill="#dfcaa8" stroke="#3d3730" stroke-width="2.2"/>
-  <circle cx="404" cy="98" r="13" fill="none" stroke="#8f7b61" stroke-width="1.3" stroke-dasharray="3 5"/>
-  <circle cx="404" cy="98" r="3.8" fill="#c7ad86" stroke="#3d3730" stroke-width="1.6"/>
-  <path d="M344 114 L344 128 M404 120 L404 130" fill="none" stroke="#6f665b" stroke-width="2" stroke-linecap="round"/>
-
-  <rect x="298" y="122" width="140" height="62" rx="12" fill="#dcc8a3" stroke="#3d3730" stroke-width="2.4"/>
-  <circle cx="324" cy="146" r="6" fill="#c7ad86" stroke="#3d3730" stroke-width="1.8"/>
-  <path d="M310 168 L320 176 M322 168 L332 176 M334 168 L344 176 M346 168 L356 176" fill="none" stroke="#b59c7b" stroke-width="1.3" stroke-linecap="round"/>
-  <polygon points="438,138 486,128 486,176 438,166" fill="#c9b088" stroke="#3d3730" stroke-width="2.4" stroke-linejoin="round"/>
-  <ellipse cx="488" cy="152" rx="10" ry="26" fill="#efe1c7" stroke="#3d3730" stroke-width="2.4"/>
-  <ellipse cx="489" cy="152" rx="4" ry="15" fill="#9aa07f" opacity=".8"/>
-
-  <!-- film still -->
-  <g transform="rotate(-2 758 150)">
-    <rect x="682" y="96" width="152" height="108" rx="4" fill="#eee2c8"/>
-    <g clip-path="url(#stillClip)">
-      <rect x="682" y="110" width="152" height="80" fill="#eee2c8"/>
-      <circle cx="790" cy="136" r="12" fill="#c8a97a"/>
-      <polygon points="682,190 736,142 770,166 798,136 834,190" fill="#8f9673"/>
-      <polygon points="682,190 712,164 744,190" fill="#6f7554"/>
-    </g>
-    <rect x="682" y="96" width="152" height="14" fill="#4b453e"/>
-    <rect x="682" y="190" width="152" height="14" fill="#4b453e"/>
-    <g fill="#f3e4c2">
-      <rect x="690" y="100" width="8" height="6" rx="1"/>
-      <rect x="708" y="100" width="8" height="6" rx="1"/>
-      <rect x="726" y="100" width="8" height="6" rx="1"/>
-      <rect x="744" y="100" width="8" height="6" rx="1"/>
-      <rect x="762" y="100" width="8" height="6" rx="1"/>
-      <rect x="780" y="100" width="8" height="6" rx="1"/>
-      <rect x="798" y="100" width="8" height="6" rx="1"/>
-      <rect x="816" y="100" width="8" height="6" rx="1"/>
-      <rect x="690" y="195" width="8" height="6" rx="1"/>
-      <rect x="708" y="195" width="8" height="6" rx="1"/>
-      <rect x="726" y="195" width="8" height="6" rx="1"/>
-      <rect x="744" y="195" width="8" height="6" rx="1"/>
-      <rect x="762" y="195" width="8" height="6" rx="1"/>
-      <rect x="780" y="195" width="8" height="6" rx="1"/>
-      <rect x="798" y="195" width="8" height="6" rx="1"/>
-      <rect x="816" y="195" width="8" height="6" rx="1"/>
-    </g>
-    <rect x="682" y="96" width="152" height="108" rx="4" fill="none" stroke="#3d3730" stroke-width="2.4"/>
+  <polygon points="470,258 590,206 590,330 470,294" fill="#fbf3e2" opacity=".6"/>
+  <path d="M470 258 L590 206 M470 294 L590 330" fill="none" stroke="#b09d80" stroke-width="1.2" stroke-dasharray="2 7" stroke-linecap="round" opacity=".7"/>
+  <g fill="#b89b6a" opacity=".5">
+    <circle cx="498" cy="244" r="2"/>
+    <circle cx="514" cy="306" r="1.6"/>
+    <circle cx="570" cy="224" r="1.7"/>
   </g>
 
-  <!-- sparkles -->
+  <!-- projector -->
+  <ellipse cx="342" cy="328" rx="128" ry="11" fill="#d9c7a7" opacity=".55"/>
+
+  <circle cx="304" cy="188" r="38" fill="#e8d7b9" stroke="#3d3730" stroke-width="2.4"/>
+  <circle cx="304" cy="188" r="25" fill="none" stroke="#8f7b61" stroke-width="1.4" stroke-dasharray="3 5"/>
+  <path d="M304 181 L304 165 M311 188 L327 188 M304 195 L304 211 M297 188 L281 188" fill="none" stroke="#8f7b61" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="304" cy="188" r="6.5" fill="#c7ad86" stroke="#3d3730" stroke-width="1.8"/>
+
+  <circle cx="370" cy="201" r="29" fill="#dfcaa8" stroke="#3d3730" stroke-width="2.4"/>
+  <circle cx="370" cy="201" r="18" fill="none" stroke="#8f7b61" stroke-width="1.4" stroke-dasharray="3 5"/>
+  <circle cx="370" cy="201" r="5" fill="#c7ad86" stroke="#3d3730" stroke-width="1.8"/>
+
+  <path d="M304 226 L304 242 M370 230 L370 241" fill="none" stroke="#6f665b" stroke-width="2.2" stroke-linecap="round"/>
+
+  <rect x="258" y="238" width="160" height="80" rx="14" fill="#dcc8a3" stroke="#3d3730" stroke-width="2.4"/>
+  <circle cx="288" cy="264" r="7" fill="#c7ad86" stroke="#3d3730" stroke-width="1.8"/>
+  <path d="M274 302 L286 311 M286 302 L298 311 M298 302 L310 311 M310 302 L322 311" fill="none" stroke="#b59c7b" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M340 258 L368 258 M340 268 L368 268" fill="none" stroke="#8f7b61" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>
+  <polygon points="418,260 464,250 464,302 418,292" fill="#c9b088" stroke="#3d3730" stroke-width="2.4" stroke-linejoin="round"/>
+  <ellipse cx="466" cy="276" rx="11" ry="28" fill="#efe1c7" stroke="#3d3730" stroke-width="2.4"/>
+  <ellipse cx="467" cy="276" rx="4.5" ry="17" fill="#9aa07f" opacity=".8"/>
+  <path d="M288 318 L280 330 M388 318 L396 330" fill="none" stroke="#3d3730" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- film reel -->
+  <ellipse cx="150" cy="406" rx="64" ry="9" fill="#d9c7a7" opacity=".5"/>
+  <circle cx="150" cy="348" r="52" fill="#e8d7b9" stroke="#3d3730" stroke-width="2.4"/>
+  <circle cx="150" cy="348" r="37" fill="none" stroke="#8f7b61" stroke-width="1.4" stroke-dasharray="3 5"/>
+  <path d="M161 359 L177 375 M139 359 L123 375 M139 337 L123 321 M161 337 L177 321" fill="none" stroke="#8f7b61" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="150" cy="348" r="9" fill="#c7ad86" stroke="#3d3730" stroke-width="2"/>
+
+  <!-- curling film strip -->
+  <path d="M168 390 C 214 436 288 438 342 398" fill="none" stroke="#3d3730" stroke-width="18" stroke-linecap="round"/>
+  <path d="M168 390 C 214 436 288 438 342 398" fill="none" stroke="#d6c09c" stroke-width="14" stroke-linecap="round"/>
+  <path d="M168 390 C 214 436 288 438 342 398" fill="none" stroke="#f4ead6" stroke-width="4" stroke-dasharray="3 7"/>
+
+  <!-- film still -->
+  <ellipse cx="594" cy="316" rx="74" ry="8" fill="#d9c7a7" opacity=".45"/>
+  <g transform="rotate(-2 594 245)">
+    <rect x="528" y="190" width="132" height="110" rx="4" fill="#eee2c8"/>
+    <g clip-path="url(#cinemaTileStillClip)">
+      <rect x="528" y="204" width="132" height="82" fill="#eee2c8"/>
+      <circle cx="624" cy="228" r="10" fill="#c8a97a"/>
+      <polygon points="528,286 574,240 604,262 630,234 660,286" fill="#8f9673"/>
+      <polygon points="528,286 554,262 584,286" fill="#6f7554"/>
+    </g>
+    <rect x="528" y="190" width="132" height="14" fill="#4b453e"/>
+    <rect x="528" y="286" width="132" height="14" fill="#4b453e"/>
+    <g fill="#f3e4c2">
+      <rect x="536" y="194" width="8" height="6" rx="1"/>
+      <rect x="554" y="194" width="8" height="6" rx="1"/>
+      <rect x="572" y="194" width="8" height="6" rx="1"/>
+      <rect x="590" y="194" width="8" height="6" rx="1"/>
+      <rect x="608" y="194" width="8" height="6" rx="1"/>
+      <rect x="626" y="194" width="8" height="6" rx="1"/>
+      <rect x="644" y="194" width="8" height="6" rx="1"/>
+      <rect x="536" y="291" width="8" height="6" rx="1"/>
+      <rect x="554" y="291" width="8" height="6" rx="1"/>
+      <rect x="572" y="291" width="8" height="6" rx="1"/>
+      <rect x="590" y="291" width="8" height="6" rx="1"/>
+      <rect x="608" y="291" width="8" height="6" rx="1"/>
+      <rect x="626" y="291" width="8" height="6" rx="1"/>
+      <rect x="644" y="291" width="8" height="6" rx="1"/>
+    </g>
+    <rect x="528" y="190" width="132" height="110" rx="4" fill="none" stroke="#3d3730" stroke-width="2.4"/>
+  </g>
+
+  <!-- pencil sparkles -->
   <g fill="#b89b6a" opacity=".8">
-    <path d="M616 72 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 z"/>
-    <path d="M926 62 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 z" opacity=".7"/>
-    <circle cx="878" cy="196" r="2.4"/>
-    <circle cx="588" cy="204" r="2"/>
-    <circle cx="938" cy="190" r="1.8" opacity=".7"/>
+    <path d="M468 106 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 z"/>
+    <path d="M100 120 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 z" opacity=".7"/>
+    <circle cx="650" cy="352" r="2.6"/>
+    <circle cx="230" cy="140" r="2.2"/>
+    <circle cx="436" cy="360" r="2" opacity=".8"/>
+    <path d="M664 98 l0 14 M657 105 l14 0" fill="none" stroke="#b39a79" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
   </g>
 </svg>
