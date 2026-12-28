@@ -121,6 +121,9 @@
 
 ### Game Collections, Directories & Platforms
 
+ -**[Doc-Files-List](https://docs.google.com/document/d/1c_yRpS-K1guwNRW29fCW6qZqYMmwxUtDJYibj9jyAGs/mobilebasic)**
+   Few list of trending games in doc.
+
 - **[FivePlay](https://fiveplay.lol/)**  
   A browser gaming hub featuring Grand Theft Auto titles and browser-based gaming experiences.  
   *GAMING HUB · GTA · BROWSER GAMING*  
