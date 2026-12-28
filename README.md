@@ -146,6 +146,11 @@
   *GAMING PLATFORM · CLASSIC GAMES · BROWSER*  
   <sub>https://cyberszone.org/</sub>
 
+- **[BitRunLog](https://bitrunlog.com/)**  
+  A directory of browser-playable games, including ports, remakes, and WebAssembly builds.  
+  *GAME DIRECTORY · BROWSER GAMES · GAME PORTS*  
+  <sub>https://bitrunlog.com/</sub>
+
 ### Individual Games & Experiences
 
 - **[Roadster Dash](https://morpii.com/roadsterdash/)**  
