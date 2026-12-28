@@ -129,10 +129,6 @@ A browser gaming resource for discovering and accessing games online.
 A browser-based gaming platform featuring classic and multiplayer gaming experiences, including Counter-Strike 1.6, GTA Vice City and other titles.  
 `GAMING PLATFORM` · `CLASSIC GAMES` · `BROWSER` · <sub>https://cyberszone.org/</sub>
 
-**[FightKaro](https://fightkaro.com/)**  
-An online fighting game platform.  
-`FIGHTING GAMES` · `BROWSER GAMING` · `ACTION` · <sub>https://fightkaro.com/</sub>
-
 ### Individual Games & Experiences
 
 **[Roadster Dash](https://morpii.com/roadsterdash/)**  
@@ -182,6 +178,14 @@ A browser-hosted Rocket League game page and build. This archive does not claim 
 **[Red Dead Redemption — PlayTab](https://playtab.st/game/red-dead-redemption)**  
 A PlayTab game page associated with Red Dead Redemption. Its current availability and playback method could not be independently verified.  
 `ACTION` · `ADVENTURE` · `GAME PAGE` · <sub>https://playtab.st/game/red-dead-redemption</sub>
+
+**[FightKaro](https://fightkaro.com/)**  
+A browser-based fighting game experience.  
+`FIGHTING` · `ACTION` · `BROWSER GAME` · <sub>https://fightkaro.com/</sub>
+
+**[Ridgeline MTB](https://ridgeline-mtb.com/)**  
+A mountain biking experience focused on off-road riding and downhill trails.  
+`MTB` · `RACING` · `3D` · <sub>https://ridgeline-mtb.com/</sub>
 
 <!--
   ADD A GAME ENTRY HERE
