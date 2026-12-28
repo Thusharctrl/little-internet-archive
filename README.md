@@ -121,6 +121,10 @@ An independent guide for discovering games and gaming experiences that run in we
 A directory of browser game ports, with games organised for discovery by platform and genre.  
 `GAME DIRECTORY` · `GAME PORTS` · <sub>https://ported2browser.com/</sub>
 
+**[Ported2Browser.io](https://ported2browser.io/)**  
+A browser gaming resource for discovering and accessing games online.  
+`GAME DIRECTORY` · `BROWSER GAMES` · <sub>https://ported2browser.io/</sub>
+
 **[CybersZone](https://cyberszone.org/)**  
 A browser-based gaming platform featuring classic and multiplayer gaming experiences, including Counter-Strike 1.6, GTA Vice City and other titles.  
 `GAMING PLATFORM` · `CLASSIC GAMES` · `BROWSER` · <sub>https://cyberszone.org/</sub>
