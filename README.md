@@ -129,6 +129,10 @@ A browser gaming resource for discovering and accessing games online.
 A browser-based gaming platform featuring classic and multiplayer gaming experiences, including Counter-Strike 1.6, GTA Vice City and other titles.  
 `GAMING PLATFORM` · `CLASSIC GAMES` · `BROWSER` · <sub>https://cyberszone.org/</sub>
 
+**[FightKaro](https://fightkaro.com/)**  
+An online fighting game platform.  
+`FIGHTING GAMES` · `BROWSER GAMING` · `ACTION` · <sub>https://fightkaro.com/</sub>
+
 ### Individual Games & Experiences
 
 **[Roadster Dash](https://morpii.com/roadsterdash/)**  
