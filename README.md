@@ -154,6 +154,11 @@
   *GAME DIRECTORY · BROWSER GAMES · GAME PORTS*  
   <sub>https://bitrunlog.com/</sub>
 
+- **[WASM Arcade](https://wasmarcade.com/)**  
+  A browser gaming resource focused on WebAssembly-based games.  
+  *WASM · BROWSER GAMES · GAMING*  
+  <sub>https://wasmarcade.com/</sub>
+
 ### Individual Games & Experiences
 
 - **[Roadster Dash](https://morpii.com/roadsterdash/)**  
